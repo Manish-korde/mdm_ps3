@@ -1,0 +1,4 @@
+{
+  "python.defaultInterpreterPath": "/home/manis/cfpb_project/venv/bin/python",
+  "python.terminal.activateEnvironment": true
+}

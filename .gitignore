@@ -1,0 +1,6 @@
+derby.log
+metastore_db/
+*.class
+__pycache__/
+.ipynb_checkpoints/
+*.tmp
