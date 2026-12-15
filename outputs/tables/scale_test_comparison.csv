@@ -1,0 +1,3 @@
+Dataset,Input_Records,Grouped_Combinations,Elapsed_Seconds,Records_Per_Second
+100K Sample,100000,522,5.98,16732.1
+Full 3-Year Dataset,15411961,658,35.1,439095.6

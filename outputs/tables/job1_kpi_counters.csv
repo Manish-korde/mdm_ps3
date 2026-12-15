@@ -1,0 +1,8 @@
+Metric,Value
+Map Input Records,"15,411,961"
+Valid Product-State Rows,"15,411,961"
+Malformed / Empty Rows,0
+Combiner Input -> Output,"15,411,961 -> 9,811"
+Reduce Output Combinations,658
+Reconciled Total Complaints,"15,411,961"
+Elapsed Time (s),35.10

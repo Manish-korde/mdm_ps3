@@ -1,0 +1,94 @@
+FSCK started by manis (auth:SIMPLE) from /127.0.0.1 for path /cfpb/input/complaints_orc at Sun Dec 13 05:30:51 UTC 2026
+
+/cfpb/input/complaints_orc <dir>
+/cfpb/input/complaints_orc/_SUCCESS 0 bytes, replicated: replication=1, 0 block(s):  OK
+
+/cfpb/input/complaints_orc/part-00000-7ff37fa9-b695-4d36-a2ee-60139bd9677e-c000.snappy.orc 59173609 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742202_1378 len=59173609 Live_repl=1
+
+/cfpb/input/complaints_orc/part-00001-7ff37fa9-b695-4d36-a2ee-60139bd9677e-c000.snappy.orc 58979064 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742201_1377 len=58979064 Live_repl=1
+
+/cfpb/input/complaints_orc/part-00002-7ff37fa9-b695-4d36-a2ee-60139bd9677e-c000.snappy.orc 58838976 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742214_1390 len=58838976 Live_repl=1
+
+/cfpb/input/complaints_orc/part-00003-7ff37fa9-b695-4d36-a2ee-60139bd9677e-c000.snappy.orc 58747718 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742204_1380 len=58747718 Live_repl=1
+
+/cfpb/input/complaints_orc/part-00004-7ff37fa9-b695-4d36-a2ee-60139bd9677e-c000.snappy.orc 58701966 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742203_1379 len=58701966 Live_repl=1
+
+/cfpb/input/complaints_orc/part-00005-7ff37fa9-b695-4d36-a2ee-60139bd9677e-c000.snappy.orc 58639725 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742205_1381 len=58639725 Live_repl=1
+
+/cfpb/input/complaints_orc/part-00006-7ff37fa9-b695-4d36-a2ee-60139bd9677e-c000.snappy.orc 58691898 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742210_1386 len=58691898 Live_repl=1
+
+/cfpb/input/complaints_orc/part-00007-7ff37fa9-b695-4d36-a2ee-60139bd9677e-c000.snappy.orc 58720098 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742209_1385 len=58720098 Live_repl=1
+
+/cfpb/input/complaints_orc/part-00008-7ff37fa9-b695-4d36-a2ee-60139bd9677e-c000.snappy.orc 58428729 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742207_1383 len=58428729 Live_repl=1
+
+/cfpb/input/complaints_orc/part-00009-7ff37fa9-b695-4d36-a2ee-60139bd9677e-c000.snappy.orc 58476778 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742215_1391 len=58476778 Live_repl=1
+
+/cfpb/input/complaints_orc/part-00010-7ff37fa9-b695-4d36-a2ee-60139bd9677e-c000.snappy.orc 58377347 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742216_1392 len=58377347 Live_repl=1
+
+/cfpb/input/complaints_orc/part-00011-7ff37fa9-b695-4d36-a2ee-60139bd9677e-c000.snappy.orc 58391487 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742213_1389 len=58391487 Live_repl=1
+
+/cfpb/input/complaints_orc/part-00012-7ff37fa9-b695-4d36-a2ee-60139bd9677e-c000.snappy.orc 58336439 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742212_1388 len=58336439 Live_repl=1
+
+/cfpb/input/complaints_orc/part-00013-7ff37fa9-b695-4d36-a2ee-60139bd9677e-c000.snappy.orc 58188619 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742206_1382 len=58188619 Live_repl=1
+
+/cfpb/input/complaints_orc/part-00014-7ff37fa9-b695-4d36-a2ee-60139bd9677e-c000.snappy.orc 58087505 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742208_1384 len=58087505 Live_repl=1
+
+/cfpb/input/complaints_orc/part-00015-7ff37fa9-b695-4d36-a2ee-60139bd9677e-c000.snappy.orc 57991919 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742211_1387 len=57991919 Live_repl=1
+
+
+Status: HEALTHY
+ Number of data-nodes:	1
+ Number of racks:		1
+ Total dirs:			1
+ Total symlinks:		0
+
+Replicated Blocks:
+ Total size:	936771877 B
+ Total files:	17
+ Total blocks (validated):	16 (avg. block size 58548242 B)
+ Minimally replicated blocks:	16 (100.0 %)
+ Over-replicated blocks:	0 (0.0 %)
+ Under-replicated blocks:	0 (0.0 %)
+ Mis-replicated blocks:		0 (0.0 %)
+ Default replication factor:	1
+ Average block replication:	1.0
+ Missing blocks:		0
+ Corrupt blocks:		0
+ Missing replicas:		0 (0.0 %)
+ Blocks queued for replication:	0
+
+Erasure Coded Block Groups:
+ Total size:	0 B
+ Total files:	0
+ Total block groups (validated):	0
+ Minimally erasure-coded block groups:	0
+ Over-erasure-coded block groups:	0
+ Under-erasure-coded block groups:	0
+ Unsatisfactory placement block groups:	0
+ Average block group size:	0.0
+ Missing block groups:		0
+ Corrupt block groups:		0
+ Missing internal blocks:	0
+ Blocks queued for replication:	0
+FSCK ended at Sun Dec 13 05:30:51 UTC 2026 in 29 milliseconds
+
+
+The filesystem under path '/cfpb/input/complaints_orc' is HEALTHY
+
+Connecting to namenode via http://localhost:9870/fsck?ugi=manis&files=1&blocks=1&path=%2Fcfpb%2Finput%2Fcomplaints_orc

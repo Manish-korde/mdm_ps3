@@ -1,0 +1,6 @@
+Metric,Value
+Narrative Lines Processed (NARRATIVE_LINES),"2,184,601"
+Meaningful Tokens Emitted (WORDS_EMITTED),"173,389,766"
+Stop/Short Tokens Filtered,"190,670,540"
+Unique Vocabulary Words (Reduce Output),"166,799"
+Elapsed Time (s),318.56

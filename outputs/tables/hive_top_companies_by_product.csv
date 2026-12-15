@@ -1,0 +1,56 @@
+Product,Company,Total_Complaints,Rank
+Checking or savings account,JPMORGAN CHASE & CO.,25512,1
+Checking or savings account,WELLS FARGO & COMPANY,24970,2
+Checking or savings account,"BANK OF AMERICA, NATIONAL ASSOCIATION",21147,3
+Checking or savings account,NAVY FEDERAL CREDIT UNION,16921,4
+Checking or savings account,Chime Financial Inc,16313,5
+Credit card,CAPITAL ONE FINANCIAL CORPORATION,31647,1
+Credit card,"CITIBANK, N.A.",28074,2
+Credit card,SYNCHRONY FINANCIAL,21511,3
+Credit card,JPMORGAN CHASE & CO.,18718,4
+Credit card,"EQUIFAX, INC.",17390,5
+Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",4637721,1
+Credit reporting or other personal consumer reports,"EQUIFAX, INC.",4338504,2
+Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,4201049,3
+Credit reporting or other personal consumer reports,LEXISNEXIS,66686,4
+Credit reporting or other personal consumer reports,"CBC Companies, Inc.",59018,5
+Debt collection,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",49013,1
+Debt collection,"EQUIFAX, INC.",47847,2
+Debt collection,CL Holdings LLC,43640,3
+Debt collection,Experian Information Solutions Inc.,43628,4
+Debt collection,Resurgent Capital Services L.P.,43257,5
+Debt or credit management,Experian Information Solutions Inc.,819,1
+Debt or credit management,"John C. Heath, Attorney at Law, PLLC",795,2
+Debt or credit management,"EQUIFAX, INC.",536,3
+Debt or credit management,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",533,4
+Debt or credit management,"Consumer Financial Services Solutions, Inc.",379,5
+"Money transfer, virtual currency, or money service","Block, Inc.",54392,1
+"Money transfer, virtual currency, or money service","Early Warning Services, LLC",20813,2
+"Money transfer, virtual currency, or money service","Paypal Holdings, Inc",18974,3
+"Money transfer, virtual currency, or money service",JPMORGAN CHASE & CO.,5121,4
+"Money transfer, virtual currency, or money service",WELLS FARGO & COMPANY,4228,5
+Mortgage,"Shellpoint Partners, LLC",9700,1
+Mortgage,Mr. Cooper Group Inc.,4818,2
+Mortgage,"Rocket Mortgage, LLC",4803,3
+Mortgage,WELLS FARGO & COMPANY,3961,4
+Mortgage,Freedom Mortgage Company,3822,5
+"Payday loan, title loan, personal loan, or advance loan","Affirm Holdings, Inc",4029,1
+"Payday loan, title loan, personal loan, or advance loan",OneMain Finance Corporation,2326,2
+"Payday loan, title loan, personal loan, or advance loan","Paramount GR Holdings, LLC",1399,3
+"Payday loan, title loan, personal loan, or advance loan",CCF Intermediate Holdings LLC,1191,4
+"Payday loan, title loan, personal loan, or advance loan","ENOVA INTERNATIONAL, INC.",1139,5
+Prepaid card,AMERICAN EXPRESS COMPANY,3969,1
+Prepaid card,Incomm Holdings Inc.,2207,2
+Prepaid card,"Block, Inc.",2049,3
+Prepaid card,Comerica,1939,4
+Prepaid card,"BANK OF AMERICA, NATIONAL ASSOCIATION",1078,5
+Student loan,MOHELA,20968,1
+Student loan,"Nelnet, Inc.",9942,2
+Student loan,"Maximus Federal Services, Inc.",6312,3
+Student loan,EdFinancial Services,4238,4
+Student loan,"Navient Solutions, LLC.",3889,5
+Vehicle loan or lease,"SANTANDER HOLDINGS USA, INC.",5168,1
+Vehicle loan or lease,ALLY FINANCIAL INC.,4365,2
+Vehicle loan or lease,"Westlake Services, LLC",3974,3
+Vehicle loan or lease,CREDIT ACCEPTANCE CORPORATION,3525,4
+Vehicle loan or lease,CAPITAL ONE FINANCIAL CORPORATION,2930,5

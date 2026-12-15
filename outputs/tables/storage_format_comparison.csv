@@ -1,0 +1,4 @@
+Format,Records,Size_MB,Compression_Ratio
+CSV (Uncompressed),15411961,4502.67,1.0
+Parquet (Snappy),15411961,1136.88,3.96
+ORC (Snappy),15411961,900.35,5.0

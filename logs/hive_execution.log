@@ -1,0 +1,352 @@
+Partitions not in metastore:	complaints_external:year=2023	complaints_external:year=2024	complaints_external:year=2025	complaints_external:year=2026
+Repair: Added partition to metastore complaints_external:year=2023
+Repair: Added partition to metastore complaints_external:year=2024
+Repair: Added partition to metastore complaints_external:year=2025
+Repair: Added partition to metastore complaints_external:year=2026
+year=2023
+year=2024
+year=2025
+year=2026
+
+SLF4J: Class path contains multiple SLF4J bindings.
+SLF4J: Found binding in [jar:file:/home/manis/cfpb_project/tools/apache-hive-3.1.3-bin/lib/log4j-slf4j-impl-2.17.1.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: Found binding in [jar:file:/home/manis/cfpb_project/tools/hadoop-3.3.6/share/hadoop/common/lib/slf4j-reload4j-1.7.36.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: See http://www.slf4j.org/codes.html#multiple_bindings for an explanation.
+SLF4J: Actual binding is of type [org.apache.logging.slf4j.Log4jLoggerFactory]
+Hive Session ID = 2bdd9dd0-2f3f-445d-b449-004a08c950ed
+
+Logging initialized using configuration in jar:file:/home/manis/cfpb_project/tools/apache-hive-3.1.3-bin/lib/hive-common-3.1.3.jar!/hive-log4j2.properties Async: true
+Hive Session ID = de654750-62f4-407c-836d-7539adeea392
+OK
+Time taken: 1.133 seconds
+OK
+Time taken: 0.025 seconds
+OK
+Time taken: 1.587 seconds
+OK
+Time taken: 0.372 seconds
+OK
+Time taken: 0.563 seconds, Fetched: 5 row(s)
+OK
+Time taken: 0.472 seconds, Fetched: 4 row(s)
+OK
+Time taken: 0.205 seconds
+Query ID = manis_20261213054336_2971cde7-1f89-4bca-b4a0-f75d6b18daf6
+Total jobs = 1
+Launching Job 1 out of 1
+Number of reduce tasks is set to 0 since there's no reduce operator
+Job running in-process (local Hadoop)
+2026-12-13 05:43:42,935 Stage-1 map = 0%,  reduce = 0%
+2026-12-13 05:43:54,985 Stage-1 map = 28%,  reduce = 0%
+2026-12-13 05:44:01,002 Stage-1 map = 44%,  reduce = 0%
+2026-12-13 05:44:07,010 Stage-1 map = 58%,  reduce = 0%
+2026-12-13 05:44:13,023 Stage-1 map = 72%,  reduce = 0%
+2026-12-13 05:44:19,032 Stage-1 map = 86%,  reduce = 0%
+2026-12-13 05:44:24,039 Stage-1 map = 100%,  reduce = 0%
+Ended Job = job_local1882041477_0001
+Stage-4 is selected by condition resolver.
+Stage-3 is filtered out by condition resolver.
+Stage-5 is filtered out by condition resolver.
+Moving data to directory hdfs://localhost:9000/user/hive/warehouse/cfpb_analysis.db/.hive-staging_hive_2026-12-13_05-43-36_835_7918027421960087093-1/-ext-10002
+Moving data to directory hdfs://localhost:9000/user/hive/warehouse/cfpb_analysis.db/complaints_managed
+MapReduce Jobs Launched: 
+Stage-Stage-1:  HDFS Read: 133521327 HDFS Write: 85684351 SUCCESS
+Total MapReduce CPU Time Spent: 0 msec
+OK
+Time taken: 47.909 seconds
+Query ID = manis_20261213054424_f13fe352-9133-4c9b-b125-8316abb67abf
+Total jobs = 2
+Launching Job 1 out of 2
+Number of reduce tasks not specified. Estimated from input data size: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Job running in-process (local Hadoop)
+2026-12-13 05:44:26,828 Stage-1 map = 0%,  reduce = 0%
+2026-12-13 05:44:32,846 Stage-1 map = 100%,  reduce = 100%
+Ended Job = job_local411006422_0002
+Launching Job 2 out of 2
+Number of reduce tasks determined at compile time: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Job running in-process (local Hadoop)
+2026-12-13 05:44:34,282 Stage-2 map = 100%,  reduce = 100%
+Ended Job = job_local1936832712_0003
+Moving data to directory /cfpb/hive_outputs/yearly_counts
+MapReduce Jobs Launched: 
+Stage-Stage-1:  HDFS Read: 269177898 HDFS Write: 171368702 SUCCESS
+Stage-Stage-2:  HDFS Read: 269177898 HDFS Write: 171368752 SUCCESS
+Total MapReduce CPU Time Spent: 0 msec
+OK
+Time taken: 9.74 seconds
+Query ID = manis_20261213054434_7cb650ea-59af-42d0-889f-35a412876e33
+Total jobs = 2
+Launching Job 1 out of 2
+Number of reduce tasks not specified. Estimated from input data size: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Job running in-process (local Hadoop)
+2026-12-13 05:44:36,176 Stage-1 map = 0%,  reduce = 0%
+2026-12-13 05:44:50,194 Stage-1 map = 100%,  reduce = 100%
+Ended Job = job_local1259228140_0004
+Launching Job 2 out of 2
+Number of reduce tasks determined at compile time: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Job running in-process (local Hadoop)
+2026-12-13 05:44:51,577 Stage-2 map = 100%,  reduce = 100%
+Ended Job = job_local1252546936_0005
+Moving data to directory /cfpb/hive_outputs/response_categories
+MapReduce Jobs Launched: 
+Stage-Stage-1:  HDFS Read: 277547842 HDFS Write: 171368802 SUCCESS
+Stage-Stage-2:  HDFS Read: 277547842 HDFS Write: 171368947 SUCCESS
+Total MapReduce CPU Time Spent: 0 msec
+OK
+Time taken: 17.132 seconds
+Query ID = manis_20261213054451_7c8a2da7-0d58-48ac-98b2-abebf7d60356
+Total jobs = 3
+Launching Job 1 out of 3
+Number of reduce tasks not specified. Estimated from input data size: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Job running in-process (local Hadoop)
+2026-12-13 05:44:53,281 Stage-1 map = 0%,  reduce = 0%
+2026-12-13 05:44:59,288 Stage-1 map = 100%,  reduce = 100%
+Ended Job = job_local2121369454_0006
+Launching Job 2 out of 3
+Number of reduce tasks not specified. Estimated from input data size: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Job running in-process (local Hadoop)
+2026-12-13 05:45:00,497 Stage-2 map = 100%,  reduce = 100%
+Ended Job = job_local46225970_0007
+Launching Job 3 out of 3
+Number of reduce tasks determined at compile time: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Job running in-process (local Hadoop)
+2026-12-13 05:45:01,726 Stage-3 map = 100%,  reduce = 100%
+Ended Job = job_local900241998_0008
+Moving data to directory /cfpb/hive_outputs/top_companies_by_product
+MapReduce Jobs Launched: 
+Stage-Stage-1:  HDFS Read: 305868358 HDFS Write: 171369092 SUCCESS
+Stage-Stage-2:  HDFS Read: 305868358 HDFS Write: 171369092 SUCCESS
+Stage-Stage-3:  HDFS Read: 305868358 HDFS Write: 171372338 SUCCESS
+Total MapReduce CPU Time Spent: 0 msec
+OK
+Time taken: 10.13 seconds
+Query ID = manis_20261213054501_1e887b2d-2494-4969-9e8b-0b5295cf96ea
+Total jobs = 6
+Launching Job 1 out of 6
+Number of reduce tasks not specified. Estimated from input data size: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Job running in-process (local Hadoop)
+2026-12-13 05:45:03,797 Stage-4 map = 0%,  reduce = 0%
+2026-12-13 05:45:14,811 Stage-4 map = 100%,  reduce = 100%
+Ended Job = job_local1803350124_0009
+Stage-8 is selected by condition resolver.
+Stage-9 is filtered out by condition resolver.
+Stage-1 is filtered out by condition resolver.
+SLF4J: Found binding in [jar:file:/home/manis/cfpb_project/tools/apache-hive-3.1.3-bin/lib/log4j-slf4j-impl-2.17.1.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: Actual binding is of type [org.apache.logging.slf4j.Log4jLoggerFactory]
+2026-12-13 05:45:28	Dump the side-table for tag: 1 with group count: 11 into file: file:/home/manis/cfpb_project/work/hive_tmp/2bdd9dd0-2f3f-445d-b449-004a08c950ed/hive_2026-12-13_05-45-01_781_3789507716431670726-1/-local-10005/HashTable-Stage-5/MapJoin-mapfile01--.hashtable
+2026-12-13 05:45:28	End of local task; Time Taken: 0.568 sec.
+Execution completed successfully
+MapredLocal task succeeded
+Launching Job 3 out of 6
+Number of reduce tasks is set to 0 since there's no reduce operator
+Job running in-process (local Hadoop)
+2026-12-13 05:45:30,110 Stage-5 map = 0%,  reduce = 0%
+2026-12-13 05:45:47,137 Stage-5 map = 100%,  reduce = 0%
+Ended Job = job_local1758366390_0010
+Launching Job 4 out of 6
+Number of reduce tasks not specified. Estimated from input data size: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Job running in-process (local Hadoop)
+2026-12-13 05:45:48,500 Stage-2 map = 100%,  reduce = 100%
+Ended Job = job_local722911569_0011
+Launching Job 5 out of 6
+Number of reduce tasks determined at compile time: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Job running in-process (local Hadoop)
+2026-12-13 05:45:49,710 Stage-3 map = 100%,  reduce = 100%
+Ended Job = job_local1847617317_0012
+Moving data to directory /cfpb/hive_outputs/product_company_state_join
+MapReduce Jobs Launched: 
+Stage-Stage-4:  HDFS Read: 332223006 HDFS Write: 171375584 SUCCESS
+Stage-Stage-5:  HDFS Read: 180271761 HDFS Write: 85687792 SUCCESS
+Stage-Stage-2:  HDFS Read: 360543522 HDFS Write: 171375584 SUCCESS
+Stage-Stage-3:  HDFS Read: 360543522 HDFS Write: 171376879 SUCCESS
+Total MapReduce CPU Time Spent: 0 msec
+OK
+Time taken: 48.004 seconds
+Query ID = manis_20261213054549_156a1d06-f986-46fa-93eb-38131cd5434e
+Total jobs = 2
+Launching Job 1 out of 2
+Number of reduce tasks not specified. Estimated from input data size: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Job running in-process (local Hadoop)
+2026-12-13 05:45:51,216 Stage-1 map = 0%,  reduce = 0%
+2026-12-13 05:46:00,225 Stage-1 map = 100%,  reduce = 100%
+Ended Job = job_local1046416708_0013
+Launching Job 2 out of 2
+Number of reduce tasks determined at compile time: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Job running in-process (local Hadoop)
+2026-12-13 05:46:01,432 Stage-2 map = 100%,  reduce = 100%
+Ended Job = job_local893846722_0014
+Moving data to directory /cfpb/hive_outputs/top_products
+MapReduce Jobs Launched: 
+Stage-Stage-1:  HDFS Read: 366366148 HDFS Write: 171378174 SUCCESS
+Stage-Stage-2:  HDFS Read: 366366148 HDFS Write: 171378513 SUCCESS
+Total MapReduce CPU Time Spent: 0 msec
+OK
+Time taken: 11.683 seconds
+Query ID = manis_20261213054601_4f3d4fcf-96e7-4ea1-8a2d-98313db21897
+Total jobs = 2
+Launching Job 1 out of 2
+Number of reduce tasks not specified. Estimated from input data size: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Job running in-process (local Hadoop)
+2026-12-13 05:46:02,784 Stage-1 map = 0%,  reduce = 0%
+2026-12-13 05:46:12,795 Stage-1 map = 100%,  reduce = 100%
+Ended Job = job_local230324104_0015
+Launching Job 2 out of 2
+Number of reduce tasks determined at compile time: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Job running in-process (local Hadoop)
+2026-12-13 05:46:14,013 Stage-2 map = 100%,  reduce = 100%
+Ended Job = job_local1924727409_0016
+Moving data to directory /cfpb/hive_outputs/top_issues
+MapReduce Jobs Launched: 
+Stage-Stage-1:  HDFS Read: 380959192 HDFS Write: 171378852 SUCCESS
+Stage-Stage-2:  HDFS Read: 380959192 HDFS Write: 171379298 SUCCESS
+Total MapReduce CPU Time Spent: 0 msec
+OK
+Time taken: 12.573 seconds
+Query ID = manis_20261213054614_37bc4015-9866-44b4-97c4-9fd9c630cf73
+Total jobs = 2
+Launching Job 1 out of 2
+Number of reduce tasks not specified. Estimated from input data size: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Job running in-process (local Hadoop)
+2026-12-13 05:46:15,436 Stage-1 map = 0%,  reduce = 0%
+2026-12-13 05:46:23,446 Stage-1 map = 100%,  reduce = 100%
+Ended Job = job_local164299260_0017
+Launching Job 2 out of 2
+Number of reduce tasks determined at compile time: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Job running in-process (local Hadoop)
+2026-12-13 05:46:24,664 Stage-2 map = 100%,  reduce = 100%
+Ended Job = job_local1995617096_0018
+Moving data to directory /cfpb/hive_outputs/top_states
+MapReduce Jobs Launched: 
+Stage-Stage-1:  HDFS Read: 401527402 HDFS Write: 171379744 SUCCESS
+Stage-Stage-2:  HDFS Read: 401527402 HDFS Write: 171379898 SUCCESS
+Total MapReduce CPU Time Spent: 0 msec
+OK
+Time taken: 10.674 seconds
+Query ID = manis_20261213054624_5b05f1c6-bd1d-41b1-acd9-b66641a24622
+Total jobs = 2
+Launching Job 1 out of 2
+Number of reduce tasks not specified. Estimated from input data size: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Job running in-process (local Hadoop)
+2026-12-13 05:46:26,057 Stage-1 map = 0%,  reduce = 0%
+2026-12-13 05:46:37,064 Stage-1 map = 100%,  reduce = 100%
+Ended Job = job_local888628243_0019
+Launching Job 2 out of 2
+Number of reduce tasks determined at compile time: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Job running in-process (local Hadoop)
+2026-12-13 05:46:38,476 Stage-2 map = 100%,  reduce = 100%
+Ended Job = job_local1361335613_0020
+Moving data to directory /cfpb/hive_outputs/monthly_trend
+MapReduce Jobs Launched: 
+Stage-Stage-1:  HDFS Read: 404875996 HDFS Write: 171380052 SUCCESS
+Stage-Stage-2:  HDFS Read: 404875996 HDFS Write: 171380606 SUCCESS
+Total MapReduce CPU Time Spent: 0 msec
+OK
+Time taken: 13.817 seconds
