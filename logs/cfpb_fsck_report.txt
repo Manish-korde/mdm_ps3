@@ -1,55 +1,55 @@
-FSCK started by manis (auth:SIMPLE) from /127.0.0.1 for path /cfpb/input/complaints_orc at Sun Dec 13 05:30:51 UTC 2026
+FSCK started by manis (auth:SIMPLE) from /127.0.0.1 for path /cfpb/input/complaints_orc at Tue Dec 15 19:06:22 UTC 2026
 
 /cfpb/input/complaints_orc <dir>
 /cfpb/input/complaints_orc/_SUCCESS 0 bytes, replicated: replication=1, 0 block(s):  OK
 
-/cfpb/input/complaints_orc/part-00000-7ff37fa9-b695-4d36-a2ee-60139bd9677e-c000.snappy.orc 59173609 bytes, replicated: replication=1, 1 block(s):  OK
-0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742202_1378 len=59173609 Live_repl=1
+/cfpb/input/complaints_orc/part-00000-f544cd72-ec7f-42ea-8247-f886f0be775e-c000.snappy.orc 59173609 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742517_1693 len=59173609 Live_repl=1
 
-/cfpb/input/complaints_orc/part-00001-7ff37fa9-b695-4d36-a2ee-60139bd9677e-c000.snappy.orc 58979064 bytes, replicated: replication=1, 1 block(s):  OK
-0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742201_1377 len=58979064 Live_repl=1
+/cfpb/input/complaints_orc/part-00001-f544cd72-ec7f-42ea-8247-f886f0be775e-c000.snappy.orc 58979064 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742512_1688 len=58979064 Live_repl=1
 
-/cfpb/input/complaints_orc/part-00002-7ff37fa9-b695-4d36-a2ee-60139bd9677e-c000.snappy.orc 58838976 bytes, replicated: replication=1, 1 block(s):  OK
-0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742214_1390 len=58838976 Live_repl=1
+/cfpb/input/complaints_orc/part-00002-f544cd72-ec7f-42ea-8247-f886f0be775e-c000.snappy.orc 58838976 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742503_1679 len=58838976 Live_repl=1
 
-/cfpb/input/complaints_orc/part-00003-7ff37fa9-b695-4d36-a2ee-60139bd9677e-c000.snappy.orc 58747718 bytes, replicated: replication=1, 1 block(s):  OK
-0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742204_1380 len=58747718 Live_repl=1
+/cfpb/input/complaints_orc/part-00003-f544cd72-ec7f-42ea-8247-f886f0be775e-c000.snappy.orc 58747718 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742506_1682 len=58747718 Live_repl=1
 
-/cfpb/input/complaints_orc/part-00004-7ff37fa9-b695-4d36-a2ee-60139bd9677e-c000.snappy.orc 58701966 bytes, replicated: replication=1, 1 block(s):  OK
-0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742203_1379 len=58701966 Live_repl=1
+/cfpb/input/complaints_orc/part-00004-f544cd72-ec7f-42ea-8247-f886f0be775e-c000.snappy.orc 58701966 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742504_1680 len=58701966 Live_repl=1
 
-/cfpb/input/complaints_orc/part-00005-7ff37fa9-b695-4d36-a2ee-60139bd9677e-c000.snappy.orc 58639725 bytes, replicated: replication=1, 1 block(s):  OK
-0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742205_1381 len=58639725 Live_repl=1
+/cfpb/input/complaints_orc/part-00005-f544cd72-ec7f-42ea-8247-f886f0be775e-c000.snappy.orc 58639725 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742509_1685 len=58639725 Live_repl=1
 
-/cfpb/input/complaints_orc/part-00006-7ff37fa9-b695-4d36-a2ee-60139bd9677e-c000.snappy.orc 58691898 bytes, replicated: replication=1, 1 block(s):  OK
-0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742210_1386 len=58691898 Live_repl=1
+/cfpb/input/complaints_orc/part-00006-f544cd72-ec7f-42ea-8247-f886f0be775e-c000.snappy.orc 58691898 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742516_1692 len=58691898 Live_repl=1
 
-/cfpb/input/complaints_orc/part-00007-7ff37fa9-b695-4d36-a2ee-60139bd9677e-c000.snappy.orc 58720098 bytes, replicated: replication=1, 1 block(s):  OK
-0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742209_1385 len=58720098 Live_repl=1
+/cfpb/input/complaints_orc/part-00007-f544cd72-ec7f-42ea-8247-f886f0be775e-c000.snappy.orc 58720098 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742515_1691 len=58720098 Live_repl=1
 
-/cfpb/input/complaints_orc/part-00008-7ff37fa9-b695-4d36-a2ee-60139bd9677e-c000.snappy.orc 58428729 bytes, replicated: replication=1, 1 block(s):  OK
-0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742207_1383 len=58428729 Live_repl=1
+/cfpb/input/complaints_orc/part-00008-f544cd72-ec7f-42ea-8247-f886f0be775e-c000.snappy.orc 58428729 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742508_1684 len=58428729 Live_repl=1
 
-/cfpb/input/complaints_orc/part-00009-7ff37fa9-b695-4d36-a2ee-60139bd9677e-c000.snappy.orc 58476778 bytes, replicated: replication=1, 1 block(s):  OK
-0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742215_1391 len=58476778 Live_repl=1
+/cfpb/input/complaints_orc/part-00009-f544cd72-ec7f-42ea-8247-f886f0be775e-c000.snappy.orc 58476778 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742511_1687 len=58476778 Live_repl=1
 
-/cfpb/input/complaints_orc/part-00010-7ff37fa9-b695-4d36-a2ee-60139bd9677e-c000.snappy.orc 58377347 bytes, replicated: replication=1, 1 block(s):  OK
-0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742216_1392 len=58377347 Live_repl=1
+/cfpb/input/complaints_orc/part-00010-f544cd72-ec7f-42ea-8247-f886f0be775e-c000.snappy.orc 58377347 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742513_1689 len=58377347 Live_repl=1
 
-/cfpb/input/complaints_orc/part-00011-7ff37fa9-b695-4d36-a2ee-60139bd9677e-c000.snappy.orc 58391487 bytes, replicated: replication=1, 1 block(s):  OK
-0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742213_1389 len=58391487 Live_repl=1
+/cfpb/input/complaints_orc/part-00011-f544cd72-ec7f-42ea-8247-f886f0be775e-c000.snappy.orc 58391487 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742507_1683 len=58391487 Live_repl=1
 
-/cfpb/input/complaints_orc/part-00012-7ff37fa9-b695-4d36-a2ee-60139bd9677e-c000.snappy.orc 58336439 bytes, replicated: replication=1, 1 block(s):  OK
-0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742212_1388 len=58336439 Live_repl=1
+/cfpb/input/complaints_orc/part-00012-f544cd72-ec7f-42ea-8247-f886f0be775e-c000.snappy.orc 58336439 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742505_1681 len=58336439 Live_repl=1
 
-/cfpb/input/complaints_orc/part-00013-7ff37fa9-b695-4d36-a2ee-60139bd9677e-c000.snappy.orc 58188619 bytes, replicated: replication=1, 1 block(s):  OK
-0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742206_1382 len=58188619 Live_repl=1
+/cfpb/input/complaints_orc/part-00013-f544cd72-ec7f-42ea-8247-f886f0be775e-c000.snappy.orc 58188619 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742502_1678 len=58188619 Live_repl=1
 
-/cfpb/input/complaints_orc/part-00014-7ff37fa9-b695-4d36-a2ee-60139bd9677e-c000.snappy.orc 58087505 bytes, replicated: replication=1, 1 block(s):  OK
-0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742208_1384 len=58087505 Live_repl=1
+/cfpb/input/complaints_orc/part-00014-f544cd72-ec7f-42ea-8247-f886f0be775e-c000.snappy.orc 58087505 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742514_1690 len=58087505 Live_repl=1
 
-/cfpb/input/complaints_orc/part-00015-7ff37fa9-b695-4d36-a2ee-60139bd9677e-c000.snappy.orc 57991919 bytes, replicated: replication=1, 1 block(s):  OK
-0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742211_1387 len=57991919 Live_repl=1
+/cfpb/input/complaints_orc/part-00015-f544cd72-ec7f-42ea-8247-f886f0be775e-c000.snappy.orc 57991919 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-1454145442-127.0.1.1-1797136640223:blk_1073742510_1686 len=57991919 Live_repl=1
 
 
 Status: HEALTHY
@@ -86,7 +86,7 @@ Erasure Coded Block Groups:
  Corrupt block groups:		0
  Missing internal blocks:	0
  Blocks queued for replication:	0
-FSCK ended at Sun Dec 13 05:30:51 UTC 2026 in 29 milliseconds
+FSCK ended at Tue Dec 15 19:06:22 UTC 2026 in 38 milliseconds
 
 
 The filesystem under path '/cfpb/input/complaints_orc' is HEALTHY
